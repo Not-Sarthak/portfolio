@@ -31,7 +31,7 @@ export default function Page() {
                 systems and backend is what i specialize in. blockchain (especially defi) is my main niche, ai being the secondary one.
               </p>
               <p className="mt-4 text-sm">
-                i was most recently a founding engineer at <a href="https://www.metengine.xyz/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 decoration-gray-300 hover:decoration-current transition-all duration-200">MetEngine</a>{" "}<img src="/work/metengine.svg" alt="" className="inline-block w-4 h-4 align-middle -translate-y-px" />.
+                i&apos;m currently a software engineer at <a href="https://ns.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 decoration-gray-300 hover:decoration-current transition-all duration-200">Network School</a>.
               </p>
               {/* <p className="mt-4 text-sm">
                 I enjoy participating in hackathons and have won <Link href="/wins" className="underline underline-offset-2 decoration-gray-300 hover:decoration-current transition-all duration-200">~20</Link> of them. Also, in my free time, I obsess over cameras, drones, and bikes.
@@ -64,6 +64,12 @@ export default function Page() {
             </div>
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 12}>
+            <div className="py-2 text-sm">
+              <div className="flex justify-between gap-4">
+                <p className="min-w-0"><a href="https://ns.com/" target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-2 decoration-gray-300 hover:decoration-current transition-all duration-200">Network School</a> <span className="text-gray-400">— software engineer</span></p>
+                <span className="text-gray-400 shrink-0">nov 2026 – present</span>
+              </div>
+            </div>
             <div className="py-2 text-sm">
               <div className="flex justify-between gap-4">
                 <p className="min-w-0"><a href="https://x.com/met_engine" target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-2 decoration-gray-300 hover:decoration-current transition-all duration-200">MetEngine</a> <span className="text-gray-400">— founding engineer</span></p>
